@@ -4,6 +4,8 @@
 Explain a drinking glass in five seconds, one sentence: what goes in,
 what stays out, and why it costs forty dollars anyway.
 
+Five seconds is the whole brief: one sentence, no setup, no second pour.
+
 The program writes that one sentence to entry.txt in the output
 directory (MAKEFUN_OUTPUT_DIR, default /output). A command-line
 argument may name the directory instead, but the grader passes none.
